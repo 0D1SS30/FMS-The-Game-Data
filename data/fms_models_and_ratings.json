@@ -1,7 +1,7 @@
 {
 	"version": "5.0",
 	"license_notice": "Pre-trained AI Random Forest + Dixon-Coles Goal Model & team ratings for FMS - The Game.",
-	"generated_at_utc": "2026-12-15T00:32:11Z",
+	"generated_at_utc": "2026-12-16T16:41:34Z",
 	"last_update_date": "14/12/2026",
 	"train_samples_count": 11996,
 	"total_matches_count": 12593,
